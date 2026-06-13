@@ -1,4 +1,4 @@
-package com.elwassitapp
+package com.elwassit.app
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
